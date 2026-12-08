@@ -1,1 +1,0 @@
-Save your evaluation tables, confusion matrices and ROC plots in this folder.\n
