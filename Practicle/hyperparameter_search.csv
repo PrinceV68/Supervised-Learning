@@ -1,0 +1,2 @@
+Best parameters,CV best RMSE (log target),Validation RMSE (USD)
+"{""model__n_estimators"": 350, ""model__min_samples_leaf"": 2, ""model__max_features"": 0.6, ""model__max_depth"": 12}",0.13503923589051972,22166.382364116747
