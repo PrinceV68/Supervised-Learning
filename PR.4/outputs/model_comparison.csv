@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 Score
+KNN,1,1,1,1
+KNN Manhattan,1,1,1,1
+SVM Linear,1,1,1,1
+SVM RBF,1,1,1,1
+Naive Bayes,1,1,1,1
